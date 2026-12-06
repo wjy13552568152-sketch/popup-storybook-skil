@@ -1,0 +1,10 @@
+node_modules/
+dist/
+workbench/
+coverage/
+.tmp/
+.env
+.env.*
+__pycache__/
+Thumbs.db
+npm-debug.log*
